@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List | Get Things Done</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/style/style.css">
+</head>
+<body>
+    <main>
+        <section class="glass-container">
+            <header>
+                <h1>My Day</h1>
+                <p id="date-display"></p>
+            </header>
+            
+            <div class="input-group">
+                <form id="todo-form">
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-list-check"></i>
+                        <input type="text" class="task-input" placeholder="What needs to be done?" required>
+                    </div>
+                    <button type="submit" class="btn-add">
+                        <i class="fa-solid fa-plus"></i> Add
+                    </button>
+                </form>
+            </div>
+
+            <div class="todo-container">
+                <ul id="todo-list" class="todo-list">
+                    <!-- Tasks will be injected here -->
+                </ul>
+                <div class="empty-state" id="empty-state" style="display: none;">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <p>All cleaned up!</p>
+                </div>
+            </div>
+            
+            <footer>
+                <p><span id="task-count">0</span> tasks remaining</p>
+            </footer>
+        </section>
+    </main>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
